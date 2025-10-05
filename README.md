@@ -1,6 +1,6 @@
-# Proyecto SQL - Gestión de Productos
+# RETO: Tablas y Esquemas - SQL
 
-Este proyecto contiene scripts SQL para la gestión de una base de datos de productos.
+Este proyecto contiene la solución al reto de creación y modificación de tablas y esquemas SQL.
 
 ## Archivo incluido
 
@@ -33,4 +33,4 @@ Para ejecutar este script en tu base de datos:
 
 ## Autor
 
-Proyecto creado para fines educativos.
+Solución del reto "Tablas y Esquemas - SQL" creado para fines educativos.
